@@ -4,6 +4,9 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/DIORAMS.unity
+    guid: 7d94de7f3a520474995ed146f9d074f6
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
